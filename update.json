@@ -1,6 +1,6 @@
 {
-  "version": "2.3.2",
-  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.2/NHAT-MINH-POS-Setup-2.3.2.exe",
-  "sha256": "C7E9DE40130093D4CC08BA23ACF6027272CB431E9EAD456DA23A0FD08415AF12",
-  "notes": "Bản 2.3.2: Sửa bố cục hóa đơn bị cắt mép phải. Lấy vùng in từ driver sau khi chọn máy; điều chỉnh lề, cột Thành tiền, QR, mã vạch và đường phân cách theo vùng in. Có lề dự phòng khi driver không cung cấp vùng in. Giữ các cải tiến nhập số lượng kg lẻ của bản 2.3.1. Đã qua 164 bài test tự động, gồm dựng bill với vùng in hẹp và lề bất đối xứng. Sau cập nhật, vui lòng in lại một hóa đơn cũ để xác nhận trên máy in thực tế."
+  "version": "2.3.3",
+  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.3/NHAT-MINH-POS-Setup-2.3.3.exe",
+  "sha256": "2E95E95B48F9269C0ABAC1CAACCEEBDCCC7B056C36B87F2ACADF11ABFFEA28BA",
+  "notes": "Bản 2.3.3: Sửa lỗi bố cục bill của bản 2.3.2 khi driver báo khổ A4/Letter. Giới hạn trang hóa đơn tối đa 80 mm, nội dung khoảng 70 mm, bắt đầu tại lề trái vùng in thay vì căn giữa toàn trang. Tiêu đề, QR và mã vạch được căn trong vùng nội dung bill. Vẫn tôn trọng vùng in hẹp hơn của máy K80 và giữ chức năng bán kg lẻ. Đã qua 169 bài test tự động, gồm kiểm tra kích thước trang, vị trí nội dung và dựng ảnh bill. Vui lòng in lại hóa đơn cũ để xác nhận trên máy in thực tế."
 }
