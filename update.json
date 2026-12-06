@@ -1,6 +1,6 @@
 {
-  "version": "2.2.5",
-  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.2.5/NHAT-MINH-POS-Setup-2.2.5.exe",
-  "sha256": "55D7665624E46075F3646A2BB641D38C86AF0BDD769E515B427EAB1BF5420B3B",
-  "notes": "Cập nhật phiên bản 2.2.5."
+  "version": "2.3.1",
+  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.1/NHAT-MINH-POS-Setup-2.3.1.exe",
+  "sha256": "7354F1B6DD34875FA504421451DD9BB0446E76C5001E46AD7541D0F33BAB9279",
+  "notes": "Bản 2.3.1: Hỗ trợ nhập số lượng kg lẻ bằng dấu chấm hoặc dấu phẩy (5.5, 5,5, 0.125), tối đa 3 chữ số thập phân. Kiểm tra số lượng và tồn kho trước khi thanh toán; xử lý hàng còn dưới 1 kg. Cải thiện hiển thị màn Tổng quan và định dạng số tiền. Đã kiểm tra 157 bài test tự động và thao tác nhập liệu trên giao diện với dữ liệu giả."
 }
