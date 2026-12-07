@@ -1,6 +1,6 @@
 {
-  "version": "2.3.3",
-  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.3/NHAT-MINH-POS-Setup-2.3.3.exe",
-  "sha256": "2E95E95B48F9269C0ABAC1CAACCEEBDCCC7B056C36B87F2ACADF11ABFFEA28BA",
-  "notes": "Bản 2.3.3: Sửa lỗi bố cục bill của bản 2.3.2 khi driver báo khổ A4/Letter. Giới hạn trang hóa đơn tối đa 80 mm, nội dung khoảng 70 mm, bắt đầu tại lề trái vùng in thay vì căn giữa toàn trang. Tiêu đề, QR và mã vạch được căn trong vùng nội dung bill. Vẫn tôn trọng vùng in hẹp hơn của máy K80 và giữ chức năng bán kg lẻ. Đã qua 169 bài test tự động, gồm kiểm tra kích thước trang, vị trí nội dung và dựng ảnh bill. Vui lòng in lại hóa đơn cũ để xác nhận trên máy in thực tế."
+  "version": "2.3.5",
+  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.5/NHAT-MINH-POS-Setup-2.3.5.exe",
+  "sha256": "3FD3C6AD366F183CC7B94C84C50FFC7D7A7B199B9912065A1EB3EC2B8AC80FD2",
+  "notes": "Bản 2.3.5: Căn thẳng tiêu đề và dữ liệu bảng bán hàng, căn phải các cột số, tách riêng cột Xóa và tăng không gian cho tên sản phẩm. Giảm phần đệm lề trái bill khoảng 0,8 mm, giữ nguyên mép phải và khổ tối đa 80 mm, vẫn tôn trọng vùng in của máy. Bổ sung tiến trình tải, phần trăm và dung lượng tải, hủy tải, thông báo lỗi tiếng Việt, log cập nhật và log bộ cài. Chỉ mở bộ cài sau khi kiểm tra SHA-256; giữ phần mềm mở nếu tải hoặc khởi chạy bộ cài thất bại. Tính năng tiến trình mới có hiệu lực sau khi cài bản này. Đã đạt 181 kiểm thử tự động. Vui lòng in thử để xác nhận lề trái trên máy in thực tế."
 }
