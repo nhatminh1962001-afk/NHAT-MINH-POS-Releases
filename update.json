@@ -1,6 +1,6 @@
 {
-  "version": "2.3.13",
-  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.13/NHAT-MINH-POS-Setup-2.3.13.exe",
-  "sha256": "FBF47D8D1DEF1CAE7D77416457907435A30C1A3AD73FC861A9836A0707037677",
-  "notes": "Bản 2.3.13: Làm gọn màn thanh toán, đổi nhãn số tiền theo hình thức trả, chỉ hiển thị tiền thừa hoặc còn nợ khi có số tiền, giữ các nút lưu ngoài vùng cuộn. Giữ nguyên cách tính tiền và phím tắt. Bao gồm các cải tiến màn khách hàng, hóa đơn, in tem, sửa lỗi nhấp đúp bảng Tổng quan và nút bị cắt trong hộp thoại hủy hóa đơn. Cửa sổ chính tự phóng to sau đăng nhập. Đã đạt 226 kiểm thử tự động."
+  "version": "2.3.14",
+  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.14/NHAT-MINH-POS-Setup-2.3.14.exe",
+  "sha256": "D054A7C2E94507401857E154B936F8F6BA716D1563C5C5CAF0C41B1C7BFE39C6",
+  "notes": "Bản 2.3.14: Hóa đơn in gọn hơn, hiển thị tiền khách đưa và tiền trả lại, làm nổi bật số còn nợ. Ẩn QR khi thanh toán đủ bằng tiền mặt hoặc chọn Kết hợp/Khác. Tối ưu cột sản phẩm và thu gọn mã vạch. Giữ nguyên căn lề khổ 80 mm, lời cảm ơn và cài đặt tích điểm."
 }
