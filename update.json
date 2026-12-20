@@ -1,6 +1,6 @@
 {
-  "version": "2.3.6",
-  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.6/NHAT-MINH-POS-Setup-2.3.6.exe",
-  "sha256": "0ED17B8A50C87D24E41A0487B3109A6D1144D389050CEC2090B9277200270E0D",
-  "notes": "Bản 2.3.6: Khôi phục cài tự động khi cập nhật trong ứng dụng, bỏ qua các bước Next/Install nhưng vẫn hiển thị tiến trình cài và lỗi. Giữ tiến trình tải, kiểm tra SHA-256 và log; không tự khởi động lại máy tính. Mở file setup thủ công vẫn hiển thị các bước cài đặt bình thường. Windows có thể yêu cầu xác nhận quyền quản trị. Lưu ý: khi nâng từ 2.3.5 lên bản này, trình cập nhật cũ vẫn có thể yêu cầu thao tác cài; cơ chế tự cài được khôi phục cho các lần cập nhật tiếp theo. Bao gồm toàn bộ sửa giao diện bán hàng và lề bill của 2.3.5. Đã đạt 183 kiểm thử tự động."
+  "version": "2.3.13",
+  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.13/NHAT-MINH-POS-Setup-2.3.13.exe",
+  "sha256": "FBF47D8D1DEF1CAE7D77416457907435A30C1A3AD73FC861A9836A0707037677",
+  "notes": "Bản 2.3.13: Làm gọn màn thanh toán, đổi nhãn số tiền theo hình thức trả, chỉ hiển thị tiền thừa hoặc còn nợ khi có số tiền, giữ các nút lưu ngoài vùng cuộn. Giữ nguyên cách tính tiền và phím tắt. Bao gồm các cải tiến màn khách hàng, hóa đơn, in tem, sửa lỗi nhấp đúp bảng Tổng quan và nút bị cắt trong hộp thoại hủy hóa đơn. Cửa sổ chính tự phóng to sau đăng nhập. Đã đạt 226 kiểm thử tự động."
 }
