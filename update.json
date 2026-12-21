@@ -1,6 +1,6 @@
 {
-  "version": "2.3.15",
-  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.15/NHAT-MINH-POS-Setup-2.3.15.exe",
-  "sha256": "72B6F49C6D34715E2BB2B31169A556C24CBC862C1CE8F5583941AB6225675F35",
-  "notes": "Bản 2.3.15: Bấm lần đầu vào ô số lượng, giá, tồn kho và các ô nhập số để chọn toàn bộ giá trị cũ, gõ số mới để thay ngay. Phần tổng kết hóa đơn chia thành hai cột, ẩn số tiền trùng lặp, in đậm khoản còn nợ và hiển thị các hình thức thực tế đã dùng khi thu nợ nhiều lần."
+  "version": "2.3.16",
+  "downloadUrl": "https://github.com/nhatminh1962001-afk/NHAT-MINH-POS-Releases/releases/download/v2.3.16/NHAT-MINH-POS-Setup-2.3.16.exe",
+  "sha256": "9A251FAD00A52668DA55B3DAE1DE220797C8296B7867350DE454CA231232E2C1",
+  "notes": "Bản 2.3.16: Thêm báo cáo cuối ngày qua Zalo cho chủ cửa hàng. Admin vào Cài đặt → Báo cáo Zalo để liên kết bằng QR và mã 4 chữ số có hiệu lực 2 phút, gửi thử và đặt giờ gửi tự động. Hỗ trợ gửi trực tiếp từ máy bán hàng, gửi bù khi mở lại POS và xem lịch sử gửi."
 }
